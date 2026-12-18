@@ -1,0 +1,25 @@
+# Build output of STM32CubeIDE, which regenerates the makefiles on every build
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.hex
+*.bin
+
+# Eclipse workspace and settings specific to a computer.
+# .project and .cproject are kept, as STM32CubeIDE needs them to import the project.
+.metadata/
+RemoteSystemsTempFiles/
+.settings/
+
+# Editors and operating systems
+.vscode/
+*~
+.DS_Store
+Thumbs.db
+desktop.ini

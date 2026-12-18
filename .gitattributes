@@ -1,0 +1,5 @@
+# Store text files with LF line endings. Git converts them on checkout as configured.
+* text=auto
+
+*.jpg binary
+*.png binary

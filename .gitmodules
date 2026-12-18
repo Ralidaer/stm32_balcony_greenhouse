@@ -1,0 +1,4 @@
+[submodule "GreenhouseApplication/hagl"]
+	path = GreenhouseApplication/hagl
+	url = https://github.com/tuupola/hagl.git
+	branch = master
